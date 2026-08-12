@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Highlights Affordable Men's Salon | Dharapuram</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="nav">
+    <div class="brand-mini"><span></span></div>
+    <a href="#book" class="nav-btn">Book Appointment</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-card">
+      <img class="main-logo" src="assets/highlights-logo.png" alt="Highlights logo">
+      <p class="franchise">Franchise Salon • Managed by Elite Lifestyle</p>
+      <h1>Premium Men’s Grooming Appointment</h1>
+      <p class="subtitle">Haircut, beard styling, hair wash, head massage, detan, hair colour & grooming services in Dharapuram.</p>
+
+      <div class="hero-actions">
+        <a class="primary" href="#book">Book Now</a>
+        <a class="secondary" href="https://www.instagram.com/highlights_dharapuram" target="_blank">Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section split">
+    <div>
+      <p class="eyebrow">About Us</p>
+      <h2>Look Good ! Feel Elite !</h2>
+      <p>Highlights Affordable Men’s Salon, Dharapuram is a professional grooming space by Elite Lifestyle. We focus on clean service, friendly Tamil communication, stylish finishing, and a comfortable customer experience.</p>
+
+      <div class="badges">
+        <span>2+ Years Running</span>
+        <span>Tamil Friendly Team</span>
+        <span>Affordable Men’s Salon</span>
+      </div>
+    </div>
+
+    <div class="elite-box">
+      <img src="assets/elite-lifestyle-logo.png" alt="Elite Lifestyle logo">
+      <p>Elite Lifestyle • Hair • Beard • Grooming</p>
+    </div>
+  </section>
+
+  <!-- ANNIVERSARY BANNER SECTION START -->
+  <div class="anniv-banner-wrapper">
+    <section class="anniv-banner-container">
+      
+      <!-- Left Hero Info -->
+      <div class="anniv-hero-left">
+        <span class="anniv-badge">🎉 3rd Anniversary Offer</span>
+        <h1 class="anniv-title">Celebrate 3 Years of Style & Perfection</h1>
+        <p class="anniv-subtitle">
+          Get our ultimate anniversary grooming transformation combo deal at an unbeatable offer price!
+        </p>
+        
+        <div class="anniv-highlights-group">
+          <div class="anniv-highlight-card">
+            <span>⏱ <b>60 Mins</b> Full Service</span>
+          </div>
+          <div class="anniv-highlight-card">
+            <span>📅 Valid: <b>17 Aug - 24 Aug</b></span>
+          </div>
+        </div>
+
+        <button type="button" class="anniv-primary-btn" onclick="selectServiceForBooking('[COMBO] COMBO - 4')">
+          Claim Anniversary Offer ➔
+        </button>
+      </div>
+
+      <!-- Right Dedicated Hero Card - COMBO 4 -->
+      <div class="anniv-card-box">
+        <span class="anniv-card-tag">3RD ANNIVERSARY</span>
+        <h3 class="anniv-card-heading">COMBO - 4</h3>
+        <p class="anniv-card-desc">Haircut + Shave / Trim + Oil Massage + Detan + Hair Color</p>
+        
+        <div class="anniv-price-container">
+          <span class="anniv-old-price">₹1499</span>
+          <span class="anniv-main-price">₹699</span>
+          <span class="anniv-discount-tag">SAVE 53%</span>
+        </div>
+
+        <ul class="anniv-features-list">
+          <li>✓ Professional Haircut</li>
+          <li>✓ Clean Shave or Beard Trim</li>
+          <li>✓ Relaxing Oil Head Massage</li>
+          <li>✓ De-Tan Skin Treatment</li>
+          <li>✓ Premium Hair Coloring</li>
+        </ul>
+
+        <button type="button" class="anniv-card-btn" onclick="selectServiceForBooking('[COMBO] COMBO - 4')">
+          Book This Combo
+        </button>
+      </div>
+
+    </section>
+  </div>
+  <!-- ANNIVERSARY BANNER SECTION END -->
+
+  <section class="section">
+    <div class="section-title">
+      <p class="eyebrow">Combo Offers</p>
+      <h2>Special Value Combos</h2>
+    </div>
+    <div class="service-grid" id="comboCards">
+      <p class="slot-info">Loading combo offers...</p>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="section-title">
+      <p class="eyebrow">Services</p>
+      <h2>Select your grooming service.</h2>
+    </div>
+
+    <div class="service-grid" id="serviceCards">
+      <p class="slot-info">Loading services...</p>
+    </div>
+  </section>
+
+  <section class="section" id="book">
+    <p class="eyebrow">Appointment</p>
+    <h2>Book Your Slot</h2>
+
+    <form class="booking" id="bookingForm">
+      <input required id="name" placeholder="Your Name" />
+      <input required id="phone" placeholder="Mobile Number" maxlength="10" />
+
+      <select required id="service">
+        <option value="">Loading services...</option>
+      </select>
+
+      <input required id="date" type="date" />
+
+      <select required id="designer">
+        <option value="">Loading barbers...</option>
+      </select>
+
+      <div class="slot-box">
+        <p class="slot-title">Available Start Times</p>
+        <div id="slotGrid" class="slot-grid">
+          <span class="slot-info">Select service, date and barber first.</span>
+        </div>
+      </div>
+
+      <input type="hidden" id="time" required />
+
+      <textarea id="notes" placeholder="Any notes? Example: preferred style, combo, etc."></textarea>
+
+      <button type="submit" id="submitBtn">Book Appointment</button>
+      
+      <!-- Enhanced Confirmation Message Container -->
+      <div id="bookingMessage" class="booking-message-container"></div>
+    </form>
+  </section>
+
+  <section class="section contact">
+    <h2>Visit Highlights Dharapuram</h2>
+    <p>352A, Gandhipuram, Udumalpet Road Roundabout, Dharapuram - 638 656</p>
+    <p>Phone: +91 90921 50650 • Email: elitelifestylesdpm@gmail.com</p>
+  </section>
+
+  <footer>© Highlights Affordable Men’s Salon • Elite Lifestyle Dharapuram</footer>
+
+<script src="script.js?v=1.0.2"></script>
+
+</body>
+</html>
